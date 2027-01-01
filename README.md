@@ -17,7 +17,7 @@ Applied statistics and AI engineering. The public work is a teaching portfolio o
 | [EvidenceOps](https://github.com/ai-xps/evidenceops) | Bounded evidence review, policy gates, human review, traces. |
 | [Healthcare Intelligence Platform](https://github.com/ai-xps/healthcare-intel-platform) | Retrieval, citations, abstention. |
 | [Clinical Terminology KG](https://github.com/ai-xps/clinical-term-kg) | Synthetic terminology, validation, abstention. |
-| [Clinical NLP](https://github.com/ai-xps/clinical-nlp) | 1,000 synthetic human ACS notes plus a frozen 400-note eval-v2 pack, exact offsets, assertion, classical comparison, and synthetic terminology ranking. |
+| [Clinical NLP](https://github.com/ai-xps/clinical-nlp) | [Explore four extraction errors](https://ai-xps.github.io/clinical-nlp/). Fictional acute-care notes, local review, and a measured comparison of rules with Llama 3.2. |
 | [Agent Reliability Benchmark](https://github.com/ai-xps/agent-reliability-benchmark) | Separate tool-use scoreboards. Blocked is not a pass. |
 | [LLM Inference Benchmark](https://github.com/ai-xps/llm-inference-benchmark) | Measured local inference, with hardware limits. |
 
