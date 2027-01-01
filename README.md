@@ -19,7 +19,7 @@ Applied statistics and AI engineering. The public work is a teaching portfolio o
 | [Clinical Terminology KG](https://github.com/ai-xps/clinical-term-kg) | Synthetic terminology, validation, abstention. |
 | [Clinical NLP](https://github.com/ai-xps/clinical-nlp) | [Explore four extraction errors](https://ai-xps.github.io/clinical-nlp/). Fictional acute-care notes, local review, and a measured comparison of rules with Llama 3.2. |
 | [Agent Reliability Benchmark](https://github.com/ai-xps/agent-reliability-benchmark) | Separate tool-use scoreboards. Blocked is not a pass. |
-| [LLM Inference Benchmark](https://github.com/ai-xps/llm-inference-benchmark) | Measured local inference, with hardware limits. |
+| [LLM Inference Benchmark](https://github.com/ai-xps/llm-inference-benchmark) | Measured local inference on Apple Silicon and an 8 GB RTX 5060 laptop GPU, with hardware limits. |
 
 ## Supporting evaluation
 
